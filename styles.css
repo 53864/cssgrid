@@ -2,9 +2,17 @@
             box-sizing: border-box;
         
         }
+        p {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 40px;
+            color: black;
+            text-align: center;
+            text-shadow: 4px 4px 6px rgb(71, 28, 28);  
+        }
         body {
             margin: 0;
             padding:0;
+            background-color: white;
         }
         #wrapper {
             display: grid;
@@ -22,58 +30,111 @@
       }
         header {
             grid-area: header;
-            background: #2d3035;
-            background: linear-gradient(0deg, rgb(25, 25, 25) 0%, rgb(38, 39, 63) 50%, rgb(25, 25, 25) 100%);
-            
-            border-radius: 20px;
-            font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-            font-size: 40px;
-            color: orange; 
-            text-align: center;
+            background: white;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: bold;
+            font-size: 80px;
+            color: rgb(62, 7, 3); 
+            justify-content:left;
+            align-items:flex-start;    
 
 
         }
 
         header .hacker {
-            background-image:url(images/download.jpg);
+            background-image:url(images/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvMjUxLXRlZGR5LTAzOS5qcGc.jpg);
             background-repeat:no-repeat;
             background-size: contain;
-            background-position: 50%;
             width: 100%;
             height: 100%;
-            padding: 40px;
+            padding: 20%;
+            text-shadow: 2px 2px 4px rgb(251, 248, 248);
+            display: flex;
+            flex-direction: row;
+            text-align: center;
+
+
+        }
+        .firstimage {
+            width: 80%;
+            height: 80%;
+            border-radius: 20px;  
+            box-shadow: 8px 8px 11px rgb(71, 28, 28);
+        }
+        .secondimage {
+            width: 70%;
+            height: 70%;
+            border-radius: 20px;  
+            box-shadow: 8px 8px 11px rgb(71, 28, 28);
+        }
+        .hacker-title {
+            font-size: 100px;
+            color: rgb(62, 7, 3);
+            text-shadow: 2px 2px 4px rgb(71, 28, 28);
+            padding-left: 20%;
         }
         nav {
             grid-area: nav;
-            background-color: blue;
+            background-color: white;
             border-radius: 20px;
             height: 50px;
-        }
+             
+            text-shadow: 2px 2px 4px rgb(71, 28, 28); }
         nav ul {
-            display: flex;
+            display: flex; 
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            list-style-type: none;
+            text-shadow: 2px 2px 4px rgb(71, 28, 28);
         }
         nav ul li a {
             color: white;
             text-decoration: none;
-            padding: 20px;
+            padding: 40px;
+            font-size: 27px;
+            
         }
         nav li {
             list-style-type: none; 
+            
         }
         main {
             grid-area: main;
-            background-color: green;
+            background-color: white;
             border-radius: 20px;
+          
+        }
+        .clothingimage {
+            width: 50%;
+            height: 50%;
+            border-radius: 20px;  
+            float: left;
+            box-shadow: 8px 8px 11px rgb(71, 28, 28);
         }
         aside {
             grid-area: aside;
-            background-color: pink;
+            background-color: white;
             border-radius: 20px;
+            box-shadow: 8px 8px 11px rgb(71, 28, 28);
 
+        }
+        .clothingimage3 {
+            width: 100%;
+            height: 50%;
+            border-radius: 20px;  
+            float: right;
+        }
+        .clothingimage2 {
+            width: 0%;
+            height: 70%;
+            border-radius: 20px;  
+            float: right;
+            box-shadow: 8px 8px 11px rgb(71, 28, 28);
         }
         footer {
             grid-area: footer;
-            background-color: tan;
+            background-color: #1f2023   ;
             border-radius: 20px;
 
 
